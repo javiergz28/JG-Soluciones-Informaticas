@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "javiergz28/JG-NextGen-Radar",
+  "sourceCommit": "994825df7fdc4c94ee31900e4139580ac73561dd",
+  "previewMode": "release-candidate",
+  "canonical": "https://javiergz28.github.io/JG-Soluciones-Informaticas/radar/",
+  "dataUpdatedAt": "2026-12-06T17:38:43.200647Z",
+  "dataSha256": "9f3c55cdf5f2e9296ba5ec4a60d89248ddb450d4db10eac5c0dc42a7bc600f1d",
+  "counts": {
+    "news": 7,
+    "repositories": 6,
+    "videos": 7
+  },
+  "files": {
+    "app.js": "a5378742da79058591cfae6c7d4a62fda98ea28acf5328820361f6f79ef59ba8",
+    "assets/logo.svg": "b8453d08181b9e21d6486d2f91e336f8b2bf8a2164bc7277c9851804380dece2",
+    "data/radar.json": "9f3c55cdf5f2e9296ba5ec4a60d89248ddb450d4db10eac5c0dc42a7bc600f1d",
+    "index.html": "c963e792607d7d08b95c11a4b59b6b02f99752820d5146b9802cf641018c418c",
+    "otto.js": "78f380eed06ecf217b82ead5843eef8ed55cb53117a3843f9b91c86cfdc2edc4",
+    "radar-live.mjs": "7fd7c9451d18ffb0790c721df9204a7c9bd2264b9244c48b234f329cd54ef8be",
+    "styles.css": "a2c04b364fe6971554acdd43039357d704c37a8305241f376a059c1ea3a0c236"
+  }
+}

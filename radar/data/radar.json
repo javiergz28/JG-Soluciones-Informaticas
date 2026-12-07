@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06T17:38:43.200647Z",
+  "news": [
+    {
+      "id": "945434b71ed25cba06492454",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "OpenAI explica cómo mide la alineación de sus modelos de IA",
+      "summary": "OpenAI publicó el 3 de diciembre una descripción de tres métodos para evaluar el comportamiento de sus modelos: pruebas de riesgos conocidos, observación durante el entrenamiento y el despliegue, y auditorías adversariales. La empresa advierte que ninguno de estos enfoques permite comprobar por sí solo el comportamiento en todas las situaciones.",
+      "impact": "Para quienes desarrollan agentes y automatizaciones, el artículo ofrece criterios para combinar pruebas reproducibles, supervisión del comportamiento real y pruebas de escenarios difíciles. No demuestra que los modelos sean seguros en todas las circunstancias.",
+      "category": "Seguridad y alineación",
+      "publishedAt": "2026-12-03T21:27:26.991632Z",
+      "sourcePublishedAt": "2026-12-03T12:00:00Z",
+      "eventDate": "2026-12-03",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Cómo se mide la alineación",
+          "text": "Las pruebas repetibles permiten comparar modelos y detectar regresiones ante riesgos ya conocidos. OpenAI también observa el comportamiento durante el entrenamiento y el uso, y emplea auditorías diseñadas para provocar fallos difíciles de detectar."
+        },
+        {
+          "heading": "Qué no demuestra una prueba",
+          "text": "Un resultado favorable en una evaluación no garantiza que un modelo actúe correctamente en escenarios nuevos. La combinación de métodos busca reunir evidencia complementaria, no certificar una seguridad absoluta."
+        }
+      ],
+      "reviewMode": "reviewed_article"
+    },
+    {
+      "id": "1e64b36b869d8d72f4a236f7",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI y Salesforce amplían su integración con agentes de IA",
+      "summary": "OpenAI anunció la ampliación de su colaboración con Salesforce. El complemento actualizado, en beta, incorpora flujos comerciales, de marketing y de gestión de ingresos a ChatGPT, además de permitir delegar tareas continuas a dots.",
+      "impact": "Puede facilitar la automatización de seguimientos comerciales y la preparación de reuniones dentro de un CRM. La disponibilidad depende de la configuración y del acceso a los productos correspondientes.",
+      "category": "Agentes y automatización",
+      "publishedAt": "2026-12-03T22:53:50.617616Z",
+      "sourcePublishedAt": "2026-12-02T01:05:00Z",
+      "eventDate": "2026-12-02",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Qué cambia para los equipos",
+          "text": "La integración conecta información comercial con ChatGPT para preparar reuniones, revisar cuentas y coordinar seguimientos. Los dots pueden mantener una tarea activa entre conversaciones y avisar cuando cambian los datos relevantes."
+        },
+        {
+          "heading": "Disponibilidad y control",
+          "text": "La ampliación se anunció como una beta. Las organizaciones deben comprobar el acceso a las funciones y mantener sus permisos y procesos de revisión antes de delegar tareas."
+        }
+      ],
+      "reviewMode": "reviewed_article"
+    },
+    {
+      "id": "aefb1c9234289f7ff7c5148a",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "title": "Google DeepMind presenta CellGemma para investigar respuestas celulares",
+      "summary": "DeepMind presentó un modelo abierto que predice respuestas de células humanas a posibles tratamientos. La compañía informa que, junto con colaboradores académicos, identificó candidatos que sensibilizaron células tumorales resistentes en pruebas de laboratorio.",
+      "impact": "Puede ayudar a priorizar experimentos biológicos. Los resultados de laboratorio no equivalen a eficacia clínica ni a un tratamiento aprobado.",
+      "category": "Investigación",
+      "publishedAt": "2026-12-03T22:53:50.617616Z",
+      "sourcePublishedAt": "2026-12-01T17:00:00Z",
+      "eventDate": "2026-12-01",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "deepmind",
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Qué intenta resolver",
+          "text": "CellGemma busca anticipar cómo podrían reaccionar células humanas ante intervenciones. El objetivo es orientar la selección de experimentos, reduciendo el espacio de hipótesis que los investigadores tienen que estudiar en el laboratorio."
+        },
+        {
+          "heading": "Qué significa el resultado",
+          "text": "Los experimentos reportados por DeepMind apuntan a posibles combinaciones de tratamientos que merecen investigación adicional. No acreditan por sí mismos una terapia eficaz para pacientes ni sustituyen los ensayos clínicos."
+        }
+      ],
+      "reviewMode": "reviewed_article"
+    },
+    {
+      "id": "47bb3376ffa7931ebf733622",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "title": "Mistral lanza Clipstral para buscar imágenes, videos y texto",
+      "summary": "Mistral presentó un modelo multimodal de aproximadamente 1,2 mil millones de parámetros que representa imágenes, videos y texto multilingüe en un mismo espacio vectorial. Sus pesos y código de inferencia se ofrecen bajo Apache 2.0.",
+      "impact": "Permite explorar búsquedas por significado en bibliotecas multimedia, catálogos de productos y archivos audiovisuales. Las comparaciones de rendimiento provienen del fabricante.",
+      "category": "Modelos y open source",
+      "publishedAt": "2026-12-03T22:53:50.617616Z",
+      "sourcePublishedAt": "2026-11-30T12:00:18Z",
+      "eventDate": "2026-11-30",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "mistral",
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Cómo funciona una búsqueda multimodal",
+          "text": "El modelo transforma imágenes, videos y texto en representaciones que pueden compararse entre sí. Esto permite buscar contenidos por su significado, aunque la consulta y el resultado pertenezcan a formatos diferentes."
+        },
+        {
+          "heading": "Dónde puede ser útil",
+          "text": "Un catálogo, un archivo audiovisual o una biblioteca documental podrían emplear estas representaciones para recuperar materiales relacionados o detectar duplicados. Mistral publica los pesos y el código de inferencia; las comparaciones de precisión son del fabricante."
+        }
+      ],
+      "reviewMode": "reviewed_article"
+    },
+    {
+      "id": "5eca8860eaebf67e99754b5d",
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Qwen 4 llega con un modelo multimodal de pesos abiertos",
+      "summary": "Hugging Face anunció el lanzamiento de Qwen4-35B-A3B, desarrollado por el equipo Qwen de Alibaba. El modelo procesa texto, imágenes y videos y cuenta con pesos bajo Apache 2.0. Está diseñado para ofrecer alternativas de ejecución local y en servidores.",
+      "impact": "Abre nuevas posibilidades para trabajar con contenido multimedia sin depender siempre de una API externa. Ejecutarlo localmente requiere hardware suficiente; no significa que funcione en cualquier dispositivo.",
+      "category": "Modelos y open source",
+      "publishedAt": "2026-12-04T08:46:25.018743Z",
+      "sourcePublishedAt": "2026-12-04T00:00:00Z",
+      "eventDate": "2026-12-04",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "huggingface",
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "reviewMode": "reviewed_article",
+      "sections": [
+        {
+          "heading": "Qué aporta Qwen 4",
+          "text": "El modelo emplea una arquitectura de expertos que activa una parte de sus parámetros para cada token, además de componentes de representación adicionales. Su ventana de contexto anunciada alcanza un millón de tokens y admite entradas de texto, imágenes y video."
+        },
+        {
+          "heading": "Cómo se puede utilizar",
+          "text": "Hugging Face informa que existen formatos cuantizados y compatibilidad con herramientas como Transformers, llama.cpp y MLX. La elección depende de la memoria disponible y del trabajo que se quiera realizar. Las cifras de rendimiento comunicadas por sus desarrolladores requieren evaluación en cada caso."
+        }
+      ]
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "California amplía el acceso a herramientas de IA para empleados públicos",
+      "summary": "OpenAI anunció un acuerdo con el estado de California para facilitar el acceso de organismos estatales y locales a herramientas de inteligencia artificial. La iniciativa apunta a reducir tareas administrativas y mejorar la prestación de servicios a la población.",
+      "impact": "La incorporación de IA podría agilizar procesos como la revisión de documentos y el acceso a información pública, siempre que se utilice con controles adecuados y supervisión humana.",
+      "category": "IA y sociedad",
+      "publishedAt": "2026-12-05T04:23:44.341598Z",
+      "sourcePublishedAt": "2026-12-04T16:00:00Z",
+      "eventDate": "2026-12-04",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sourceTitle": "Expanding AI access for California’s public servants",
+      "reviewMode": "reviewed_article",
+      "sections": [
+        {
+          "heading": "Qué contempla el acuerdo",
+          "text": "Las agencias elegibles pueden contratar ChatGPT Enterprise bajo condiciones específicas del acuerdo estatal, sin cuota mensual de plataforma por usuario y con descuento sobre el uso. No se trata de acceso gratuito ilimitado ni de una obligación de adopción."
+        },
+        {
+          "heading": "Qué puede cambiar para la ciudadanía",
+          "text": "La empresa propone aplicaciones como apoyo en trámites, presupuestos y documentos complejos. La mejora efectiva dependerá de la implementación de cada organismo y de la protección de datos y la revisión de las respuestas generadas."
+        }
+      ]
+    },
+    {
+      "id": "4f74d0be62886077cb1d8596",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "OpenAI y Anthropic alertan sobre debilidades criptográficas",
+      "summary": "OpenAI y Anthropic comunicaron que, durante pruebas con modelos aún no publicados, sus investigadores detectaron por separado debilidades matemáticas en ciertos sistemas criptográficos. Las empresas aclararon que los hallazgos no representan una amenaza inmediata para el público ni afectan los estándares poscuánticos de NIST.",
+      "impact": "El anuncio refuerza la necesidad de que las organizaciones planifiquen la transición a estándares criptográficos resistentes a futuros avances, sin confundir una advertencia preventiva con un ataque confirmado.",
+      "category": "Seguridad y criptografía",
+      "publishedAt": "2026-12-06T04:18:40.972187Z",
+      "sourcePublishedAt": "2026-12-05T09:00:00Z",
+      "eventDate": "2026-12-05",
+      "editorialStatus": "verified",
+      "basis": "primary_announcement",
+      "reviewNote": "Redacción editorial en español a partir de la fuente original. Las afirmaciones se atribuyen a sus autores; no son una evaluación independiente.",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "supports": "Contenido y contexto de la publicación original."
+        }
+      ],
+      "sourceTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "reviewMode": "reviewed_article",
+      "sections": [
+        {
+          "heading": "Qué se conoce",
+          "text": "Los laboratorios informaron a las autoridades estadounidenses y respaldan acelerar la migración a criptografía poscuántica. Según el comunicado, las debilidades estaban presentes en la matemática subyacente y fueron identificadas mediante pruebas de capacidades de modelos."
+        },
+        {
+          "heading": "Qué implica para las organizaciones",
+          "text": "Ambas empresas anunciaron que adelantarán la transición de sus sistemas hacia los nuevos estándares durante la primera mitad de 2027. El comunicado no prueba que se estén explotando las debilidades contra usuarios ni que todos los sistemas de cifrado actuales hayan quedado comprometidos."
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "youtube:w_AEMFfs5f0",
+      "videoId": "w_AEMFfs5f0",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "Creá una web que se actualiza sola con ChatGPT y GitHub | Radar IA",
+      "url": "https://www.youtube.com/watch?v=w_AEMFfs5f0",
+      "thumbnail": "https://i4.ytimg.com/vi/w_AEMFfs5f0/hqdefault.jpg",
+      "description": "Probá el Radar de IA: https://javiergz28.github.io/JG-NextGen-Radar/\nCopiá y adaptá el código: https://github.com/javiergz28/JG-NextGen-Radar\n\n¿Y si tu próxima web buscara y organizara la información que te interesa? Te muestro cómo construí el Radar de IA desde un chat convencional de ChatGPT, con Desktop Commander, GitHub Pages y GitHub Actions, sin usar CoWork.\n\nEl Radar reúne noticias, herramientas y videos de inteligencia artificial. La misma idea se puede adaptar a recetas, deportes, matemáticas o recursos para estudiar. En este recorrido de menos de dos minutos vas a ver qué hace cada herramienta y cómo se conectan el código, las automatizaciones y la web.\n\nHACÉ TU PROPIA VERSIÓN\n1. Visitá el Radar y explorá sus secciones.\n2. Abrí el repositorio y usá Fork para crear una copia en tu cuenta de GitHub.\n3. Leé el README, elegí tus fuentes y adaptá el proyecto a tu tema.\n4. Configurá tus propias automatizaciones y probá cada cambio antes de publicarlo.\n\nEl código original se ofrece con licencia MIT: conservá el aviso de copyright y la licencia. La marca, OTTO y los materiales de terceros mantienen sus propios derechos.\nLicencia: https://github.com/javiergz28/JG-NextGen-Radar/blob/main/LICENSE\n\n00:00 Una web para tus intereses\n00:14 Radar de IA: el proyecto real\n00:24 ChatGPT y Desktop Commander\n00:41 GitHub Pages, código público y MIT\n00:51 Automatizaciones con GitHub Actions\n01:07 Adaptá el radar a tu temática\n01:17 Costos, límites y próximos pasos\n01:31 Seguí explorando con OTTO\n\n¿QUÉ SIGNIFICA USD 0?\nEl alojamiento y las automatizaciones pueden funcionar sin costo adicional dentro de los límites gratuitos. Las herramientas de desarrollo tienen sus propios planes. Para usar GitHub Pages con GitHub Free, el repositorio debe ser público. Revisá las condiciones vigentes antes de configurar tu copia.\n\nJG Next Gen: https://javiergz28.github.io/JG-Soluciones-Informaticas/\nChatGPT: https://chatgpt.com/\nDesktop Commander: https://desktopcommander.app/\nGitHub Pages: https://docs.github.com/en/pages\nGitHub Actions: https://docs.github.com/en/actions\n\nNarración con mi propia voz clonada; música y motion graphics originales. Miniaturas ilustrativas asistidas por IA y capturas auténticas del proyecto en el video.\n\n¿Qué radar crearías vos? Contame la temática en los comentarios.\n\n#ChatGPT #Automatizacion #GitHub #InteligenciaArtificial #DesarrolloWeb",
+      "publishedAt": "2026-12-05T16:00:10Z"
+    },
+    {
+      "id": "youtube:gUxmyxqUd84",
+      "videoId": "gUxmyxqUd84",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "¿La IA puede romper el cifrado de Internet? La alerta de 8 gigantes",
+      "url": "https://www.youtube.com/watch?v=gUxmyxqUd84",
+      "thumbnail": "https://i4.ytimg.com/vi/gUxmyxqUd84/hqdefault.jpg",
+      "description": "Ocho gigantes tecnológicos pidieron acelerar la transición a la criptografía poscuántica el 2 de diciembre de 2026. ¿Qué descubrió Claude y qué significa para nuestra seguridad digital?\n\nHAWK, AES reducido y cuatro trabajos sobre retículas: explico los hallazgos públicos, sus límites y los tres estándares NIST (ML-KEM, ML-DSA y SLH-DSA). No se ha demostrado una ruptura general del cifrado. Los descubrimientos reservados de la NSA no se identifican con los trabajos públicos sin evidencia.\n\nJG Next Gen: https://javiergz28.github.io/JG-Soluciones-Informaticas/\nEnlaces disponibles también en el perfil del canal.\nVideo relacionado: Singularidad tecnológica.\n\nFuentes primarias y archivo:\nComunicado conjunto / Joint statement (02/12/2026): https://openai.com/index/joint-statement-post-quantum-cryptography/\nAnthropic — comunicado / statement: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\nNSA — aviso / advisory: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nONCD / NSA / CISA — documento / statement: https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf\nAnthropic — HAWK / AES (28/07/2026): https://www.anthropic.com/research/discovering-cryptographic-weaknesses\nAnthropic — retículas / lattices (30/11/2026): https://github.com/anthropics/formal-math\nCIRG — evaluación / assessment (30/11/2026): https://cirg.org/statements/1/\nNCSC — evaluación / assessment (01/12/2026): https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf\nNIST — FIPS 203, 204, 205: https://csrc.nist.gov/Projects/Post-Quantum-Cryptography\n\nDocumentos oficiales de Estados Unidos y del NCSC británico reproducidos con atribución. Diagramas conceptuales, motion graphics 2D y música original. Narración con mi voz clonada autorizada (ElevenLabs). Retrato de portada editado mediante IA.\n\n#InteligenciaArtificial #Ciberseguridad #Criptografía #PostQuantum #JGNextGen #Shorts",
+      "publishedAt": "2026-12-04T23:00:12Z"
+    },
+    {
+      "id": "youtube:VvXm-tC58yU",
+      "videoId": "VvXm-tC58yU",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "¿Ya estamos viviendo la singularidad tecnológica? Elon Musk y el futuro de la IA",
+      "url": "https://www.youtube.com/watch?v=VvXm-tC58yU",
+      "thumbnail": "https://i3.ytimg.com/vi/VvXm-tC58yU/hqdefault.jpg",
+      "description": "¿Ya estamos viviendo la singularidad tecnológica? Elon Musk afirma que la superinteligencia ha llegado. En este microdocumental exploramos sus declaraciones, el origen de la hipótesis, los avances recientes de la IA y lo que podrían significar para la ciencia, el trabajo y la educación.\n\nLa singularidad es una hipótesis, no un hecho científico establecido. La demostración matemática mencionada fue anunciada y está bajo revisión.\n\nJG Next Gen: https://javiergz28.github.io/JG-Soluciones-Informaticas/\nTambién disponible desde los enlaces del perfil del canal.\n\nFuentes y referencias:\n• Elon Musk, X, 22/11/2026: https://x.com/elonmusk/status/2124464633490850164\n• Levent Alpöge, 20/11/2026: https://alpo.ge/remark.pdf\n• Associated Press, 21/11/2026: https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8\n• I. J. Good, 1965: https://doi.org/10.1016/S0065-2458%2808%2960418-0\n• Vernor Vinge, 1993: https://ntrs.nasa.gov/citations/19940022856\n• Ray Kurzweil, 2024: https://www.writingsbyraykurzweil.com/a-singularity-q-a\n• Stanford AI Index 2026: https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance\n• METR, 20/11/2026: https://metr.org/blog/2026-11-20-q4-2026-capability-update/\n• International AI Safety Report 2026: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026\n• Grace et al., 2024: https://arxiv.org/abs/2401.02843\n\nCréditos de archivo:\nElon Musk: Daniel Oberhaus, CC BY 2.0; recorte y tratamiento de color: https://commons.wikimedia.org/wiki/File:Elon_Musk_(33377877458).jpg\nLicencia: https://creativecommons.org/licenses/by/2.0/\nBernhard Riemann: dominio público, https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg\nENIAC: U.S. Army, dominio público, https://commons.wikimedia.org/wiki/File:Classic_shot_of_the_ENIAC_(full_resolution).jpg\n\nGuion, motion graphics y música originales. Narración con clon autorizado de mi propia voz (ElevenLabs). Portada con retrato editado mediante IA.\n\n#InteligenciaArtificial #SingularidadTecnológica #ElonMusk #AGI #Superinteligencia #JGNextGen #Shorts",
+      "publishedAt": "2026-12-03T13:10:13Z"
+    },
+    {
+      "id": "youtube:iUYEEDiU1rw",
+      "videoId": "iUYEEDiU1rw",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "Hermes por dentro: así funcionan mis automatizaciones con IA y Python",
+      "url": "https://www.youtube.com/watch?v=iUYEEDiU1rw",
+      "thumbnail": "https://i2.ytimg.com/vi/iUYEEDiU1rw/hqdefault.jpg",
+      "description": "En el primer episodio te mostré cómo automatizo mi día. Ahora te muestro qué ocurre por dentro: a las 5 un cron de Hermes ejecuta un script de Python, consulta Gmail y Google Calendar por API y accede a Outlook mediante OAuth. Erni, mi asistente de IA, organiza la información y me envía un resumen a Telegram. También recibo un radar de noticias de IA con sus fuentes.\n\nEpisodio 1: https://youtu.be/cawNY-vgSYU\n\nTecnologías: Hermes Agent (Nous Research), Python (@ThePSF), Gmail y Google Calendar (Google Workspace), Outlook (@Microsoft365), OAuth, APIs, cron y Telegram.\nHermes: https://github.com/NousResearch/hermes-agent\nPython: https://www.python.org/\nPython Software Foundation: https://www.youtube.com/@ThePSF\nGoogle Workspace: https://www.youtube.com/user/GoogleApps\nMicrosoft 365: https://www.youtube.com/@Microsoft365\nTelegram: https://telegram.org/\nMi proyecto: https://javiergz28.github.io/JG-Soluciones-Informaticas/\n\n¿Qué parte te gustaría ver en un tutorial?\n\nCapítulos:\n00:00 Introducción\n00:14 Cron, Python y OAuth\n00:36 Erni y el resumen\n00:51 Radar IA\n\n#HermesAgent #Python #Automatizacion #AgentesIA #OAuth #InteligenciaArtificial #Telegram",
+      "publishedAt": "2026-12-02T10:15:30Z"
+    },
+    {
+      "id": "youtube:cawNY-vgSYU",
+      "videoId": "cawNY-vgSYU",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "Así automatizo mi día con Hermes, Python e inteligencia artificial",
+      "url": "https://www.youtube.com/watch?v=cawNY-vgSYU",
+      "thumbnail": "https://i4.ytimg.com/vi/cawNY-vgSYU/hqdefault.jpg",
+      "description": "Cada mañana a las 5, mi sistema revisa Gmail, Outlook y Google Calendar. Un agente de IA analiza la información y me envía un resumen por Telegram.\n\nEn este video te cuento cómo organizo mis automatizaciones personales con Hermes Agent, scripts de Python, APIs y tareas programadas, y por qué no todo necesita inteligencia artificial.\n\nTecnologías: Hermes Agent (Nous Research), Gmail y Google Calendar (Google Workspace), Outlook (@Microsoft365), Python (@ThePSF), Telegram, APIs y cron.\n\nHermes: https://hermes-agent.nousresearch.com/\nPython: https://www.python.org/\nPython Software Foundation: https://www.youtube.com/@ThePSF\nGoogle Workspace: https://www.youtube.com/user/GoogleApps\nMicrosoft 365: https://www.youtube.com/@Microsoft365\nTelegram: https://telegram.org/\nMi proyecto: https://javiergz28.github.io/JG-Soluciones-Informaticas/\n\n¿Qué tarea repetitiva te gustaría automatizar? Mirá el segundo episodio, donde te muestro cómo funciona por dentro: https://youtu.be/iUYEEDiU1rw\n\nCapítulos:\n00:00 Mi rutina\n00:10 Automatización de las 5 AM\n00:27 Supervisión de procesos\n00:37 Cómo conecto Hermes, Python y las APIs\n00:48 Scripts e inteligencia artificial\n01:02 El resultado\n\n#HermesAgent #Automatizacion #InteligenciaArtificial #Python #AgentesIA #Productividad #Telegram",
+      "publishedAt": "2026-12-02T09:56:52Z"
+    },
+    {
+      "id": "youtube:jRq2oDqOaiU",
+      "videoId": "jRq2oDqOaiU",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "Así creé una web 3D con ChatGPT, MCP y Blender",
+      "url": "https://www.youtube.com/watch?v=jRq2oDqOaiU",
+      "thumbnail": "https://i3.ytimg.com/vi/jRq2oDqOaiU/hqdefault.jpg",
+      "description": "¿Qué hay detrás de una web 3D creada con inteligencia artificial? Te muestro cómo conecté ChatGPT con Blender mediante MCP para construir CORE-01 y OTTO, y cómo llevé los modelos y animaciones a JG Next Gen.\n\nGitHub Pages y GitHub Actions permiten publicar y validar cambios. JavaScript y Canvas controlan el scroll de CORE-01; Three.js y WebGL dan vida a OTTO. Desktop Commander me ayudó a revisar y ajustar el proyecto en mis equipos.\n\nTecnologías: @OpenAI (ChatGPT), @BlenderOfficial (Blender y Cycles), @GitHub (Pages y Actions), MCP, Three.js, WebGL, Canvas, JavaScript, GLB, AVIF, WebP, Desktop Commander y @Elevenlabs (narración con mi propia voz clonada).\n\nVisitá el proyecto: https://javiergz28.github.io/JG-Soluciones-Informaticas/\nTambién encontrás el acceso directo a la web en los enlaces del perfil de Atlas Indómito.\nDesktop Commander: https://desktopcommander.app/\nThree.js: https://threejs.org/\n\n¿Qué parte del proceso te gustaría que muestre en detalle?\n\n#InteligenciaArtificial #ChatGPT #MCP #Blender #DesarrolloWeb #ThreeJS #DesktopCommander #JGNextGen",
+      "publishedAt": "2026-12-02T08:48:06Z"
+    },
+    {
+      "id": "youtube:KvbiGJxZjhY",
+      "videoId": "KvbiGJxZjhY",
+      "channelId": "UC95R9lT2fOMIePGS2FTS0rA",
+      "title": "De una idea a una experiencia web 3D | JG Next Gen #Shorts",
+      "url": "https://www.youtube.com/watch?v=KvbiGJxZjhY",
+      "thumbnail": "https://i4.ytimg.com/vi/KvbiGJxZjhY/hqdefault.jpg",
+      "description": "Detrás de cada idea hay pruebas, errores, decisiones y mucho aprendizaje. En este video comparto cómo transformé JG Soluciones Informáticas en JG Next Gen: una experiencia web interactiva con identidad visual renovada, animación 3D, scroll sincronizado y OTTO, mi personaje digital.\n\nExplorá el resultado: https://javiergz28.github.io/JG-Soluciones-Informaticas/\nTambién encontrás el acceso directo a la web en los enlaces del perfil de Atlas Indómito.\n\nTecnologías: HTML, CSS, JavaScript, Blender (@BlenderOfficial), Three.js, WebGL, GitHub Pages y GitHub Actions (@GitHub), ChatGPT (@OpenAI) y MCP.\n\n¿Qué parte del proceso te gustaría conocer en profundidad?\n\n#JGNextGen #WebDevelopment #Blender #ThreeJS #JavaScript #WebGL #ChatGPT #MCP #GitHub #Shorts",
+      "publishedAt": "2026-11-29T12:07:58Z"
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo:microsoft/playwright-mcp",
+      "name": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "lastPushAt": "2026-12-01T22:33:59Z",
+      "readmeUrl": "https://github.com/microsoft/playwright-mcp/blob/main/README.md",
+      "title": "Playwright MCP",
+      "summary": "Conecta asistentes de inteligencia artificial con un navegador para explorar páginas, completar formularios y comprobar aplicaciones web.",
+      "useCase": "Probar una tienda online o verificar que un formulario funcione después de actualizar una web.",
+      "requirements": "Node.js 20 o superior, un navegador compatible y un cliente que admita MCP.",
+      "caution": "Limitar el acceso a sitios y sesiones autorizados. Revisar las acciones que puedan modificar datos o realizar compras.",
+      "reviewNote": "Guía editorial elaborada a partir del README original. No implica instalación, auditoría de seguridad ni validación práctica.",
+      "editorialStatus": "verified",
+      "publishedAt": "2026-12-03T21:27:26.991632Z",
+      "steps": [
+        "Comprobá que tu equipo tiene Node.js y que tu asistente admite servidores MCP.",
+        "Consultá la configuración oficial de Playwright MCP para tu cliente y añadí el servidor.",
+        "Empezá con una página de prueba y pedile al agente que inspeccione su estructura y compruebe un formulario sin enviar datos reales."
+      ],
+      "reviewMode": "reviewed_guide"
+    },
+    {
+      "id": "repo:microsoft/markitdown",
+      "name": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "license": "MIT",
+      "language": "Python",
+      "lastPushAt": "2026-12-03T04:59:30Z",
+      "readmeUrl": "https://github.com/microsoft/markitdown/blob/main/README.md",
+      "title": "MarkItDown",
+      "summary": "Convierte PDF, Word, Excel y otros archivos a Markdown para que los asistentes de IA puedan leer y analizar su contenido.",
+      "useCase": "Transformar manuales o documentos de trabajo en una base de conocimiento consultable por un agente.",
+      "requirements": "Python 3.10 a 3.14; dependencias opcionales según el formato de archivo.",
+      "caution": "La conversión no reproduce necesariamente el diseño original. Algunos complementos de IA y servicios externos pueden generar costos. Usá archivos autorizados y conversión local cuando corresponda.",
+      "reviewNote": "Guía editorial elaborada a partir del README original. No implica instalación, auditoría de seguridad ni validación práctica.",
+      "editorialStatus": "verified",
+      "publishedAt": "2026-12-03T22:53:50.617616Z",
+      "steps": [
+        "Prepará un entorno virtual de Python y elegí los formatos que necesitás convertir.",
+        "Instalá la herramienta siguiendo su README oficial, con las dependencias correspondientes.",
+        "Probá con un documento propio, revisá el Markdown generado y luego incorporalo a tu base de conocimiento."
+      ],
+      "reviewMode": "reviewed_guide"
+    },
+    {
+      "id": "repo:langchain-ai/langgraph",
+      "name": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "license": "MIT",
+      "language": "Python",
+      "lastPushAt": "2026-12-03T22:35:49Z",
+      "readmeUrl": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
+      "title": "LangGraph",
+      "summary": "Framework para organizar agentes y automatizaciones en flujos con estado, memoria y puntos de supervisión humana.",
+      "useCase": "Crear un asistente que investiga, prepara un resultado y espera aprobación antes de actuar; puede recuperar el estado si se interrumpe.",
+      "requirements": "Python y las dependencias del proyecto; configurar persistencia y un modelo si el flujo lo necesita.",
+      "caution": "El framework es abierto, pero los modelos y servicios externos pueden tener costos. La recuperación requiere configurar persistencia correctamente.",
+      "reviewNote": "Guía editorial elaborada a partir del README original. No implica instalación, auditoría de seguridad ni validación práctica.",
+      "editorialStatus": "verified",
+      "publishedAt": "2026-12-03T22:53:50.617616Z",
+      "steps": [
+        "Consultá el tutorial inicial de LangGraph y prepará un entorno Python.",
+        "Definí un flujo pequeño con un estado compartido y dos o tres pasos claramente separados.",
+        "Añadí persistencia y un punto de aprobación; probá cómo responde el flujo ante una interrupción."
+      ],
+      "reviewMode": "reviewed_guide"
+    },
+    {
+      "id": "repo:morluto/rea",
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "license": "MIT",
+      "language": "TypeScript",
+      "lastPushAt": "2026-12-04T08:42:14Z",
+      "readmeUrl": "https://github.com/morluto/rea/blob/main/README.md",
+      "title": "REA — Reverse Engineer Anything",
+      "summary": "Conecta agentes de programación con herramientas de análisis de software para estudiar cómo funciona una aplicación y documentar sus hallazgos.",
+      "useCase": "Comprender el comportamiento de una aplicación propia o de un proyecto autorizado, por ejemplo, para documentar una función existente.",
+      "requirements": "Node.js, un agente compatible y, según el análisis, herramientas adicionales descritas por el proyecto.",
+      "caution": "Usar únicamente sobre software propio o con autorización. Revisar licencias, permisos y dependencias; no es una certificación de seguridad ni una invitación a eludir protecciones.",
+      "reviewNote": "Guía editorial elaborada a partir del README original. No implica instalación, auditoría de seguridad ni validación práctica.",
+      "editorialStatus": "verified",
+      "publishedAt": "2026-12-04T08:46:25.018743Z",
+      "reviewMode": "reviewed_guide",
+      "steps": [
+        "Leé la guía oficial de instalación y confirmá que tu agente y sistema operativo sean compatibles.",
+        "Prepará un proyecto propio o una muestra de práctica autorizada.",
+        "Seguí la guía del proyecto y pedí una explicación del comportamiento observado, comprobando las evidencias y limitaciones."
+      ]
+    },
+    {
+      "id": "repo:affaan-m/ecc",
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "license": "MIT",
+      "language": "JavaScript",
+      "lastPushAt": "2026-12-01T22:33:12Z",
+      "readmeUrl": "https://github.com/affaan-m/ECC/blob/main/README.md",
+      "title": "ECC",
+      "summary": "Conjunto de habilidades, agentes, reglas y flujos reutilizables para mejorar la organización del trabajo de asistentes de programación.",
+      "useCase": "Estandarizar cómo un agente planifica una modificación, ejecuta pruebas, revisa sus resultados y conserva aprendizajes.",
+      "requirements": "Un agente de programación compatible; consultar la matriz oficial de soporte porque las funciones dependen del cliente.",
+      "caution": "Usar únicamente canales oficiales y revisar qué permisos solicita cada extensión. El repositorio abierto es MIT; sus servicios alojados comerciales son independientes.",
+      "reviewNote": "Guía editorial elaborada a partir del README original. No implica instalación, auditoría de seguridad ni validación práctica.",
+      "editorialStatus": "verified",
+      "publishedAt": "2026-12-05T04:23:44.341598Z",
+      "reviewMode": "reviewed_guide",
+      "steps": [
+        "Identificá tu cliente de programación y consultá la matriz de compatibilidad del README.",
+        "Elegí un único método de instalación oficial y revisá qué reglas, habilidades y permisos incorpora.",
+        "Probá primero un proyecto de ejemplo: planificación, cambio pequeño, pruebas y revisión antes de adoptar nuevos flujos."
+      ]
+    },
+    {
+      "id": "repo:deepseek-ai/deepseek-harness",
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "license": "MIT",
+      "language": "TypeScript",
+      "lastPushAt": "2026-12-05T14:05:59Z",
+      "readmeUrl": "https://github.com/deepseek-ai/deepseek-harness/blob/master/README.md",
+      "title": "DeepSeek Harness",
+      "summary": "Entorno abierto para construir y ejecutar agentes mediante una arquitectura modular de complementos, con interfaz web local.",
+      "useCase": "Experimentar con un agente de desarrollo al que se incorporan funcionalidades mediante plugins sin reconstruir todo el sistema.",
+      "requirements": "Node.js; para compilar desde el código fuente también se requiere pnpm. Consultar las instrucciones y el aviso de seguridad oficiales.",
+      "caution": "Está en vista previa para desarrolladores y puede introducir cambios incompatibles. Revisar el aislamiento y los permisos antes de usar datos o proyectos reales; un proveedor de IA externo puede cobrar.",
+      "reviewNote": "Guía editorial elaborada a partir del README original. No implica instalación, auditoría de seguridad ni validación práctica.",
+      "editorialStatus": "verified",
+      "publishedAt": "2026-12-06T04:18:40.972187Z",
+      "reviewMode": "reviewed_guide",
+      "steps": [
+        "Revisá la documentación y el aviso de seguridad del proyecto antes de instalarlo.",
+        "Prepará un entorno de prueba con Node.js y seguí la opción de ejecución desde npm descrita en el README.",
+        "Abrí la interfaz local, probá un flujo sencillo y evaluá los complementos individualmente antes de usarlos en producción."
+      ]
+    }
+  ]
+}
